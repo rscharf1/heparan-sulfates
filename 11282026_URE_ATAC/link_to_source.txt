@@ -1,0 +1,2 @@
+ATAC: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250619
+RNA: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250622

@@ -1,0 +1,9 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	73_high_R1	/gs/gsfs0/home/rscharf/steidl_lab/heparan-sulfates/11182026_Admera_URE_MPP3/fastqc/73_high_R1_fastqc.zip
+FastQC	all_sections	51_high_R2	/gs/gsfs0/home/rscharf/steidl_lab/heparan-sulfates/11182026_Admera_URE_MPP3/fastqc/51_high_R2_fastqc.zip
+FastQC	all_sections	51_low_R1	/gs/gsfs0/home/rscharf/steidl_lab/heparan-sulfates/11182026_Admera_URE_MPP3/fastqc/51_low_R1_fastqc.zip
+FastQC	all_sections	51_low_R2	/gs/gsfs0/home/rscharf/steidl_lab/heparan-sulfates/11182026_Admera_URE_MPP3/fastqc/51_low_R2_fastqc.zip
+FastQC	all_sections	73_low_R1	/gs/gsfs0/home/rscharf/steidl_lab/heparan-sulfates/11182026_Admera_URE_MPP3/fastqc/73_low_R1_fastqc.zip
+FastQC	all_sections	73_low_R2	/gs/gsfs0/home/rscharf/steidl_lab/heparan-sulfates/11182026_Admera_URE_MPP3/fastqc/73_low_R2_fastqc.zip
+FastQC	all_sections	73_high_R2	/gs/gsfs0/home/rscharf/steidl_lab/heparan-sulfates/11182026_Admera_URE_MPP3/fastqc/73_high_R2_fastqc.zip
+FastQC	all_sections	51_high_R1	/gs/gsfs0/home/rscharf/steidl_lab/heparan-sulfates/11182026_Admera_URE_MPP3/fastqc/51_high_R1_fastqc.zip
